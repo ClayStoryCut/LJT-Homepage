@@ -9,7 +9,7 @@ baseurl: "/LJT-Homepage"
 repository: "ClayStoryCut/LJT-Homepage"
 
 # Site author / sidebar
- author:
+author:
   avatar: "profile.png"
   name: "Junteng Liu"
   pronouns: ""
@@ -109,7 +109,7 @@ atom_feed:
   path: ""
 
 # SEO
- google_site_verification:
+google_site_verification:
 bing_site_verification:
 alexa_site_verification:
 yandex_site_verification:
