@@ -9,6 +9,14 @@ redirect_from:
 
 Junteng Liu is a first-year Ph.D. candidate at the HKUST NLP Group, Hong Kong University of Science and Technology. He graduated from Shanghai Jiao Tong University (SJTU) in June 2024. His research focuses on natural language processing and machine learning. His research interests include LLM Reasoning and Reinforcement Learning, Hallucination in Vision-Language Models (VLM), and LLM Truthfulness and Interpretability.
 
+## Personal Details
+
+- **Name:** Junteng Liu
+- **Current position:** First-year Ph.D. candidate at HKUST NLP Group, Hong Kong University of Science and Technology
+- **Previous education:** Shanghai Jiao Tong University (SJTU), graduated June 2024
+- **Research focus:** Natural Language Processing and Machine Learning
+- **Research interests:** LLM Reasoning and Reinforcement Learning; Hallucination in Vision-Language Models (VLM); LLM Truthfulness and Interpretability
+
 ## Academic Background
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024 – Present
