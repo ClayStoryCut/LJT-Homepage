@@ -1,0 +1,19 @@
+name: Verify build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+          bundler-cache: true
+      - run: bundle exec jekyll build --baseurl "/LJT-Homepage"
+      - run: |
+          grep -q "Junteng Liu" _site/index.html
+          grep -q "SynLogic" _site/publications/index.html
+          echo "Verification passed"
