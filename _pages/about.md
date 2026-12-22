@@ -7,29 +7,29 @@ redirect_from:
   - /about.html
 ---
 
-Junteng Liu is a first-year Ph.D. candidate at the HKUST NLP Group, Hong Kong University of Science and Technology. Junteng Liu graduated from Shanghai Jiao Tong University (SJTU) in June 2024. Research focuses on natural language processing and machine learning, with research interests in LLM Reasoning and Reinforcement Learning, Hallucination in Vision-Language Models (VLM), and LLM Truthfulness and Interpretability.
+Junteng Liu is a first-year PhD candidate at the HKUST NLP Group, Hong Kong University of Science and Technology. Junteng Liu graduated from Shanghai Jiao Tong University (SJTU) in June 2024. Research focuses on natural language processing and machine learning, with research interests in LLM Reasoning and Reinforcement Learning, Hallucination in Vision-Language Models (VLM), and LLM Truthfulness and Interpretability.
 
 ## Personal Details
 
 - **Name:** Junteng Liu
-- **Current position:** First-year Ph.D. candidate at HKUST NLP Group, Hong Kong University of Science and Technology
+- **Current position:** First-year PhD candidate at HKUST NLP Group, Hong Kong University of Science and Technology
 - **Previous education:** Shanghai Jiao Tong University (SJTU), graduated June 2024
 - **Research focus:** Natural Language Processing and Machine Learning
 - **Research interests:** LLM Reasoning and Reinforcement Learning; Hallucination in Vision-Language Models (VLM); LLM Truthfulness and Interpretability
 
 ## Academic Background
 
-- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024 – Present
+- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024-Present
   - HKUST NLP Group; supervisor: Professor Junxian He
-- **B.Eng.**, Shanghai Jiao Tong University, 2020 – 2024 (graduated June 2024)
+- **B.Eng.**, Shanghai Jiao Tong University, 2020-2024 (graduated June 2024)
   - Previously advised by Professor Junxian He during undergraduate studies
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX, February 2025 – Present
-- **Research Intern**, Tencent WXG, June 2024 – September 2024
+- **Research Intern**, MINIMAX, February 2025 - Present
+- **Research Intern**, Tencent WXG, June 2024 - September 2024
   - Advisor: Zifei Shan
-- **Research Intern**, Shanghai AI Lab, June 2023 – December 2023
+- **Research Intern**, Shanghai AI Lab, June 2023 - December 2023
   - Advisor: Prof. Yu Cheng
 
 ## Honors and Awards
